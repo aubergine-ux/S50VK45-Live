@@ -16,7 +16,9 @@ S50 is the chassis. VK45 is the V8. The cheetah is what Infiniti called the FX: 
 
 <img src="docs/tour.gif" alt="A simulated drive: speed climbing, the engine page, reading two trouble codes, then an overheating warning filling the screen" width="720">
 
-<a href="https://aubergine-ux.github.io/S50VK45-Live/"><img src="https://img.shields.io/badge/Try_the_live_demo-c084fc?style=for-the-badge&labelColor=c084fc" alt="Try the live demo" height="44"></a>
+<br><br>
+
+<a href="https://aubergine-ux.github.io/S50VK45-Live/"><img src="docs/demo-button.svg" alt="Try the live demo" width="358"></a>
 
 </div>
 
