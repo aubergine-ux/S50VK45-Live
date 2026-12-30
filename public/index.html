@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>S50VK45-Live</title>
+    <meta
+      name="description"
+      content="Live engine data for the first-gen Infiniti FX45, on the factory nav screen. This page is a simulated drive."
+    />
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page">
+      <h1>S50VK45-Live</h1>
+      <p>
+        Live engine data for the first-gen FX45, sized for the factory nav screen. This page is a simulated drive, so
+        press things.
+      </p>
+    </header>
+
+    <div id="bez">
+      <div id="scr">
+        <div id="bg"></div>
+        <div id="safe">
+          <section class="pg on" id="p0">
+            <div id="spd">
+              <span class="n" id="vSpd">0</span
+              ><span class="lab"><span id="uSpd">mph</span><br /><span id="sSpd"></span></span>
+            </div>
+            <div id="side">
+              <div class="t" id="tC"><span class="lab">Coolant</span><span class="n" id="vC">--</span></div>
+              <div class="t" id="tV"><span class="lab">Battery</span><span class="n" id="vV">--</span></div>
+            </div>
+            <div id="rev">
+              <div id="bar"><i></i></div>
+              <div id="scale">
+                <span>0</span><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span
+                ><span>7</span>
+              </div>
+              <div id="verd" class="idle">Waiting</div>
+            </div>
+          </section>
+          <section class="pg" id="p1"></section>
+          <section class="pg" id="p2">
+            <div id="cHead"></div>
+            <div id="cList"></div>
+            <div id="cHint"></div>
+          </section>
+          <section class="pg" id="p3">
+            <div class="lab" style="color: #fff">Adjust until the yellow frame just fits</div>
+            <div id="fList"></div>
+            <div id="fHint"></div>
+          </section>
+          <div id="frame"></div>
+          <div id="foot"><b id="pgN">Drive</b><span id="net">Starting</span><span id="dots"></span></div>
+        </div>
+        <div id="al" role="alert"><b id="alN"></b><strong id="alT"></strong><span id="alS"></span></div>
+        <div id="dim"></div>
+      </div>
+    </div>
+
+    <div class="page" id="keys">
+      <button id="kP">Previous</button><button id="kO">OK</button><button id="kN">Next</button>
+      <button id="kH" class="x">Fake an overheat</button><button id="kB" class="x">Fake a dead alternator</button>
+    </div>
+    <section class="page two">
+      <div>
+        <h2>Controls in the car</h2>
+        <p>
+          Any USB knob, clicker or keyboard. Scroll, arrows or Page Up/Down change screens and Enter is OK. The factory
+          joystick only talks to the factory nav, so it can’t drive this.
+        </p>
+      </div>
+      <div>
+        <h2>Old readings disappear</h2>
+        <p>
+          A number that hasn’t been refreshed turns into a dash. It never keeps showing a stale temperature as if it
+          were live.
+        </p>
+      </div>
+    </section>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
