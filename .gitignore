@@ -1,0 +1,13 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+.env
+
+# editor and assistant files
+.vscode/
+.idea/
+.claude/
+CLAUDE.md
+AGENTS.md
+.cursor/
