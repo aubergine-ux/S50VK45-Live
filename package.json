@@ -1,0 +1,28 @@
+{
+  "name": "s50vk45-live",
+  "version": "0.1.0",
+  "description": "Live engine data for the first-gen Infiniti FX45, on the factory nav screen",
+  "license": "MIT",
+  "author": "Aubergine-UX",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aubergine-ux/S50VK45-Live.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js --open",
+    "demo": "node src/index.js --demo --open",
+    "test": "node --test --test-timeout=20000"
+  },
+  "dependencies": {
+    "serialport": "^12.0.0",
+    "ws": "^8.18.0"
+  },
+  "prettier": {
+    "singleQuote": true,
+    "printWidth": 120
+  }
+}
